@@ -1,0 +1,15 @@
+Package: local.lenardniegel.webloginhelper
+Name: Web Login Helper
+Version: 0.1
+Architecture: iphoneos-arm
+Maintainer: Lenardniegel
+Author: Claude (AI) for Lenardniegel
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 12.0)
+Description: UNTESTED. Log in on x.com inside Twitter 7.29.1 and fill the login cookie into the password box. Needs TweetEnabler.
+Filename: ./WebLoginHelper_0.1.deb
+Size: 6922
+MD5sum: d20bf4cd95ed3288c1ae0f8dbab21bc4
+SHA1: 560f525e895f62be56ec7637d6b90364a8988001
+SHA256: f20b8de9f477c4287a3f2c113605b723306223e3068835dab7606d8fc43c5160
+
